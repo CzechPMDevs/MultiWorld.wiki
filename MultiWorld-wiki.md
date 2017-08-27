@@ -1,44 +1,42 @@
-## MultiWorld wiki
+## Commands:
 
-### Commands:
-
-##### Create Command:
+#### Create Command:
 - usage: /mw create <level> [seed] [generator]
 - permission: mw.cmd.create
 - aliases: add, new, generate
 - generators: Normal, Flat, Nether
 
-##### Teleport Command:
+#### Teleport Command:
 - usage: /mw teleport <level> [player]
 - permission: mw.cmd.teleport
 - aliases: tp
 
-##### List Command:
+#### List Command:
 - usage: /mw list
 - permission: mw.cmd.list
 - aliases: ls
 
-##### Help Command:
+#### Help Command:
 - usage: /mw help
 - permission: mw.cmd.help
 - aliases: ?
 
-##### Delete Command:
+#### Delete Command:
 - usage: /mw delete <level>
 - permission: mw.cmd.delete
 - aliases: rm, del, remove
 
-##### Load Command:
+#### Load Command:
 - usage: /mw load <level>
 - permission: mw.cmd.load
 - aliases: ld
 
-##### Unload Command:
+#### Unload Command:
 - usage: /mw unload <level>
 - permission: mw.cmd.unload
 - aliases: unld
 
-### Permissions:
+## Permissions:
 
 - Default Permissions: mw
    - All Commands Permissions: mw.cmd
