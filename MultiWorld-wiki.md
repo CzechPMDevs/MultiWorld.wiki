@@ -36,6 +36,11 @@
 - permission: mw.cmd.unload
 - aliases: unld
 
+#### Update Command:
+- usage: /mw update <spawn|lobby|defaultlevel> [options]
+- permissions: mw.cmd.updete
+- aliases: upte, ue
+
 ## Permissions:
 
 - Default Permissions: mw
